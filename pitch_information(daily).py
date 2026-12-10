@@ -4,6 +4,7 @@ import io
 from pybaseball import statcast_pitcher
 import pandas as pd
 import plotly.graph_objects as go
+import gdown
 
 st.set_page_config(layout="wide")
 
